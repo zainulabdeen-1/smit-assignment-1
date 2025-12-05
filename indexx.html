@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Banner</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial;
+    }
+
+    body{
+      background: #000000;
+      color: white;
+    }
+
+    /* MAIN HERO SECTION */
+    .hero{
+      height: 65vh;
+      width: 100%;
+      background: linear-gradient(135deg, #0a0f24, #0d0035);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* SHAPES */
+    .hero::before,
+    .hero::after{
+      content: "";
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      background: rgba(255,0,150,0.4);
+      filter: blur(120px);
+      border-radius: 50%;
+    }
+
+    .hero::before{
+      top: -80px;
+      left: -80px;
+    }
+
+    .hero::after{
+      bottom: -80px;
+      right: -80px;
+    }
+
+    /* CONTENT */
+    .content{
+      position: absolute;
+      top: 40%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+    }
+
+    /* TAGS */
+    .tag{
+      font-size: 20px;
+      margin: 10px 0;
+      opacity: 0.9;
+    }
+
+    .tag span{
+      margin-right: 8px;
+    }
+
+    /* BUTTONS */
+    .buttons{
+      margin-top: 20px;
+    }
+
+    .btn{
+      padding: 10px 24px;
+      background: rgb(150, 58, 236);
+      color: white;
+      border-radius: 20px;
+      text-decoration: none;
+      margin: 0 10px;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .btn:hover{
+      background: #ff4f00;
+      transform: scale(1.05);
+    }
+
+    /* TITLE BELOW */
+    .title-section{
+      padding: 30px 0;
+      text-align: center;
+      background: hsl(0, 0%, 0%);
+    }
+
+    .title-section h1{
+      font-size: 32px;
+    }
+
+    .title-section h1 span{
+      color: #e63946;
+    }
+
+    .title-section h2{
+      margin-top: 8px;
+      font-size: 22px;
+      color: #ccc;
+    }
+  </style>
+
+</head>
+<body>
+
+  <div class="hero">
+
+    <div class="content">
+      <div class="tags">
+        <p class="tag"><span>💻</span> Web Developer</p>
+        <p class="tag"><span>🖌️</span> UI / UX Designer</p>
+      </div>
+
+      <div class="buttons">
+        <a href="#" class="btn">Like My Work</a>
+        <a href="#" class="btn">Connect with me</a>
+      </div>
+    </div>
+
+  </div>
+
+  <section class="title-section">
+    <h1>Personal <span>Portfolio</span> Website</h1>
+    <h2>using HTML | CSS</h2>
+  </section>
+
+</body>
+</html>
